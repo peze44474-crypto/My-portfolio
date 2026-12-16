@@ -1,43 +1,51 @@
+const menuToggle = document.getElementById("menu-toggle");
+const siteHeader = document.querySelector(".site-header");
+const mobileNavLinks = document.querySelectorAll(".mobile-nav a");
 
-// MOBILE MENU FUNCTIONALITY
+if (menuToggle && siteHeader) {
 
-const menuTrigger = document.getElementById('menuTrigger');
-const triggerText = document.getElementById('triggerText');
-const sideDrawer = document.getElementById('sideDrawer');
-const drawerBackdrop = document.getElementById('drawerBackdrop');
-const drawerLinks = document.querySelectorAll('.drawer-link');
+    menuToggle.addEventListener("click", function () {
 
-function setMenuState(open) {
+        const isOpen = siteHeader.classList.toggle("menu-open");
 
-    menuTrigger.classList.toggle('is-open', open);
-    sideDrawer.classList.toggle('is-open', open);
-    drawerBackdrop.classList.toggle('is-open', open);
+        menuToggle.setAttribute("aria-expanded", isOpen);
 
-    menuTrigger.setAttribute('aria-expanded', open);
-    sideDrawer.setAttribute('aria-hidden', !open);
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation" : "Open navigation"
+        );
 
-    triggerText.textContent = open ? '' : '';
+    });
 
-    document.body.style.overflow = open ? 'hidden' : '';
+    mobileNavLinks.forEach(function (link) {
+
+        link.addEventListener("click", function () {
+
+            siteHeader.classList.remove("menu-open");
+
+            menuToggle.setAttribute("aria-expanded", "false");
+
+            menuToggle.setAttribute("aria-label", "Open navigation");
+
+        });
+
+    });
+
 }
 
-menuTrigger.addEventListener('click', () => {
-    const isOpen = sideDrawer.classList.contains('is-open');
-    setMenuState(!isOpen);
-});
 
-drawerBackdrop.addEventListener('click', () => {
-    setMenuState(false);
-});
+const pageWidth = document.documentElement.clientWidth;
 
-drawerLinks.forEach((link) => {
-    link.addEventListener('click', () => {
-        setMenuState(false);
-    });
-});
-
-document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && sideDrawer.classList.contains('is-open')) {
-        setMenuState(false);
-    }
-});
+[...document.querySelectorAll("body *")]
+    .filter(element => {
+        const rect = element.getBoundingClientRect();
+        return rect.right > pageWidth + 2 ||
+               rect.left < -2;
+    })
+    .map(element => ({
+        element: element.tagName.toLowerCase(),
+        class: element.className,
+        left: Math.round(element.getBoundingClientRect().left),
+        right: Math.round(element.getBoundingClientRect().right),
+        width: Math.round(element.getBoundingClientRect().width)
+    }));

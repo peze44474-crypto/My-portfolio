@@ -1,357 +1,361 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <meta name="description"
-        content="Promise — Creative web developer building beautiful and functional digital experiences.">
+        content="Promise — Creative developer building thoughtful and beautiful digital experiences." />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
-        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
-        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>PROMISE.DEV — Web Developer</title>
 
-    <link href="https://fonts.googleapis.com/css2?family=DM Sans:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet">
+    <!-- Social Media Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="PROMISE.DEV — Web Developer" />
+    <meta property="og:description"
+        content="Hey, I'm Promise. I build clean websites and edit for people and small brands-always learning, improving and putting real care into every project." />
+    <meta property="og:image" content="https://yourdomain.com/images/social-preview-optimised.jpg" />
+    <meta property="og:url" content="https://yourdomain.com" />
+    <meta property="og:site_name" content="PROMISE.DEV" />
 
-    <title>Promise.Dev</title>
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="PROMISE.DEV — Web Developer" />
+    <meta name="twitter:description" content="Turning ideas into reality." />
+    <meta name="twitter:image" content="https://yourdomain.com/images/social-preview-optimised.jpg" />
 
-    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link href="https://fonts.googleapis.com/css2?family=Coiny&family=DM+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
 
-    <div class="portfolio-container">
+    <!-- Header section -->
+    <header class="site-header">
+        <div class="availability">
+            <span class="availability-dot"></span>
+            Available for New Project
+        </div>
 
-        <!-- Mobile Header -->
-        <header class="site-header">
+        <nav class="desktop-nav">
+            <a href="#projects">Work</a>
+            <a href="#skills">Service</a>
+            <a href="#about">Experience</a>
+            <a href="#contact">Contact</a>
+        </nav>
 
-            <a href="#home" class="brand">
-                <img src="images/logo.svg" alt="Promise logo">
-            </a>
+        <a href="#contact" class="header-button">Let's Talk</a>
 
-            <nav class="desktop-navigation">
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#skills">Skills</a>
-                <a href="#projects">Projects</a>
-                <a href="#contact">Contact</a>
-            </nav>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"
+            aria-controls="mobile-nav">
+            <span></span>
+            <span></span>
+        </button>
 
-            <button class="menu-trigger" id="menuTrigger" aria-expanded="false" aria-controls="sideDrawer">
-
-                <span class="trigger-text" id="triggerText"></span>
-
-                <span class="burger-lines" aria-hidden="true">
-                    <span></span>
-                    <span></span>
-                </span>
-
-            </button>
-
-        </header>
-
-        <!-- Sidebar -->
-
+        <nav class="mobile-nav" id="mobile-nav">
+            <a href="#projects">Work</a>
+            <a href="#skills">Service</a>
+            <a href="#about">Experience</a>
+            <a href="#contact">Contact</a>
+            <a href="mailto:peze44474@gmail.com">Let's Talk</a>
+        </nav>
+    </header>
 
 
-        <!-- Mobile Menu Backdrop -->
-        <div class="drawer-backdrop" id="drawerBackdrop"></div>
+    <!-- MAIN CONTENT -->
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="hero-label"> WEB DEVELOPER & DIGITAL CREATOR</p>
 
-        <!-- Mobile Navigation Drawer -->
-        <aside class="side-drawer" id="sideDrawer" aria-hidden="true">
+                <h1>
+                    Web developer<br />
+                    and <span>Editor.</span>
+                </h1>
 
+                <p class="hero-description">
+                    I design and codes responsive webites and edit visual content
+                    for brands and creators improving my craft with every project
+                    I deliver and turing ideas to reality.
 
-            <nav class="drawer-nav">
-                <a href="#home" class="drawer-link">Home</a>
+                </p>
 
-                <a href="#about" class="drawer-link">About</a>
+                <div class="hero-buttons">
+                    <a href="#projects" class="button-primary"> Explore My Work </a>
 
-                <a href="#skills" class="drawer-link">skills</a>
-
-                <a href="#projects" class="drawer-link">Projects</a>
-
-                <a href="#contact" class="drawer-link">Contact</a>
-            </nav>
-
-        </aside>
-
-
-
-        <!-- Main Content -->
-        <main class="main-content">
-
-            <!-- Hero Section -->
-            <section class="hero" id="home">
-
-                <div class="hero-content">
-
-                    <p class="hero-subtitle">Full-Stack Web Developer</p>
-
-                    <h1>
-                        Full-Stack
-                        <span>Web Developer.</span>
-                    </h1>
-
-
-                    <p class="hero-description">
-                        I build modern, responsive and functional websites,
-                        bringing ideas to life through frontend design
-                        and backend development.
-                    </p>
-
-
-                    <div class="hero-buttons">
-
-                        <a href="#projects" class="primary-btn">
-                            Explore My Work ↗
-                        </a>
-
-                        <a href="#about" class="secondary-btn">
-                            About Me
-                        </a>
-
-                    </div>
-
+                    <a href="#about" class="button-secondary"> About Me </a>
                 </div>
+            </div>
 
+            <img src="images/Promise-hero-optimised.jpg" alt="Promise — Web Developer" fetchpriority="high"
+                decoding="async" />
+        </section>
 
+        <!-- ABOUT SECTION -->
+        <section class="about" id="about">
+            <div class="about-top">
+                <p class="section-label"> ABOUT ME</p>
+                <span class="about-note"> GOOD WEBSITES AND CLEAN EDITS, BUILT FROM SCRATCH STILL LEARNING</span>
+            </div>
 
-            </section>
-
-
-            <!-- About Section -->
-            <section class="about-section" id="about">
-
-                <div class="about-content">
-
-                    <p class="section-label">ABOUT ME</p>
-
+            <div class="about-main">
+                <div class="about-heading">
                     <h2>
-                        I Bulid Website that
-                        <span> Help your Business Grow</span>
+                        Websites built to
+                        <span>move,</span>
+                        hold attention, and make sense
                     </h2>
+                </div>
 
-                    <p class="about-intro">
-                        I'm Promise a full stack web developer focused
-                        on building clean, reliable websites from scratch.
-                        As I wrap up my final full-stack training,
-                        I'm passionate about working with brands and businesses
-                        to bring their visions and ideas online without stress.
+                <div class="about-details">
+
+                    <p>
+                        I spend my time coding, editing, tinkering with layouts, motion, and front and back end code
+                        until the details are satistfied. My goal is simple to build websites for brands
+                        and founders that look international and work without friction.
                     </p>
 
-                    <a href="#projects" class="about-link">
-                        Explore my work <span>↗</span>
-                    </a>
-
+                    <a href="#editorial" class="about-link"> MORE ABOUT ME </a>
                 </div>
+            </div>
 
-            </section>
+            <div class="about-bottom">
+                <span>WEB DEVELOPMENT</span>
+                <span>VIDEO EDITING</span>
+                <span> TRANSPARENT</span>
+            </div>
+        </section>
 
-            <!-- Skills Section -->
-            <section class="skills-section" id="skills">
-
-                <div class="skills-content">
-
-                    <p class="section-label">MY EXPERTISE</p>
-
-                    <h2>
-                        Tools I Use to
-                        <span>Build Ideas.</span>
-                    </h2>
-
-                    <p class="skills-intro">
-                        Technologies and tools I use to create
-                        modern, responsive and functional websites.
-                    </p>
-
-                    <div class="skill-category">
-
-                        <h3>Web Development</h3>
-
-                        <div class="skills-grid">
-                            <div class="skill-item">HTML5</div>
-                            <div class="skill-item">CSS3</div>
-                            <div class="skill-item">JavaScript</div>
-                            <div class="skill-item">PHP</div>
-                            <div class="skill-item">MySQL</div>
-                        </div>
-
-                    </div>
-
-                    <div class="skill-category">
-
-                        <h3>Creative & Digital Skills</h3>
-
-                        <div class="skills-grid">
-                            <div class="skill-item">Video Editing</div>
-                            <div class="skill-item">Photo Editing</div>
-                            <div class="skill-item">Content Creation</div>
-                            <div class="skill-item">Digital Creativity</div>
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </section>
-
-            <!-- Projects Section -->
-            <section class="projects-section" id="projects">
-
-                <div class="projects-content">
-
-                    <p class="section-label">MY WORK</p>
-
-                    <h2>
-                        Selected
-                        <span>Projects.</span>
-                    </h2>
-
-                    <p class="projects-intro">
-                        A collection of projects where ideas
-                        become meaningful digital experiences.
-                    </p>
-
-                </div>
-
-                <div class="project-card">
-
-                    <div class="project-image">
-                        <img src="images/Preze-preview.jpg" alt="PREZE streetwear website">
-                    </div>
-
-                    <div class="project-info">
-
-                        <p class="project-category">E-COMMERCE / WEB DEVELOPMENT</p>
-
-                        <h3>PREZE — Independent Streetwear</h3>
-
-                        <p>
-                            A modern streetwear e-commerce experience
-                            designed with a clean interface, product
-                            browsing, shopping cart and checkout system.
-                        </p>
-
-                        <div class="project-tech">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                            <span>PHP</span>
-                            <span>MySQL</span>
-                        </div>
-
-                        <div class="project-links">
-                            <a href="https://preze.free.nf/preze" target="_blank" rel="noopener noreferrer">
-                                Live Preview ↗
-                            </a>
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </section>
-
-            <!-- Contact Section -->
-            <section class="contact-section" id="contact">
-
-                <div class="contact-content">
-
-                    <p class="section-label">GET IN TOUCH</p>
-
-                    <h2>
-                        Have a Project
-                        <span>in Mind?</span>
-                    </h2>
-
-                    <p class="contact-intro">
-                        Have an idea, a project or an opportunity?
-                        I'd love to hear from you. Let's create
-                        something meaningful together.
-                    </p>
-
-                    <a href="mailto:peze44474@gmail.com" class="contact-button">
-                        Let's Talk ↗
-                    </a>
-
-                    <a href="https://wa.me/2348069623782" target="_blank" rel="noopener noreferrer"
-                        class="whatsapp-button">
-                        Chat on WhatsApp ↗
-                    </a>
-
-                </div>
-
-            </section>
-
-        </main>
-
-    </div>
-
-
-    <!-- FOOTER SECTION -->
-    <footer class="footer">
-
-        <div class="footer-content">
-
-            <!-- Brand -->
-            <div class="footer-brand">
-                <h2>PROMISE<span>.</span>DEV</h2>
-                <p>Turning ideas into reality.</p>
-                <p class="footer-description">
-                    Building meaningful digital experiences
-                    through creativity and technology.
+        <!-- SKILLS SECTION -->
+        <section class="skills" id="skills">
+            <div class="skills-header">
+                <p class="section-label"> WHAT I DO</p>
+                <p class="skills-intro">
+                    Web tools and creative edit I actually build with.
                 </p>
             </div>
 
-            <!-- Quick Links -->
-            <div class="footer-links">
+            <div class="skills-title">
+                <h2>Skills & <span>Expertise.</span></h2>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <span class="skill-category"> STRUCTURE</span>
+                    <h3>HTML</h3>
+                    <p>Foundation of the web.</p>
+                </div>
+
+                <div class="skill-item">
+                    <span class="skill-category"> STYLING</span>
+                    <h3>CSS</h3>
+                    <p> Clean User interface, Layouts and responsiveness.</p>
+                </div>
+
+                <div class="skill-item">
+                    <span class="skill-category"> INTERACTION</span>
+                    <h3>JavaScript</h3>
+                    <p> Interactive page behaviour.</p>
+                </div>
+
+                <div class="skill-item">
+                    <span class="skill-category"> BACKEND</span>
+                    <h3>PHP</h3>
+                    <p> Server logic, forms, dynamic page handling.</p>
+                </div>
+
+                <div class="skill-item">
+                    <span class="skill-category"> DATABASE</span>
+                    <h3>MySQL</h3>
+                    <p>Saving and organizing structured data.</p>
+                </div>
+
+                <div class="skill-item">
+                    <span class="skill-category">VIDEO AND VISUAL EDITING</span>
+                    <h3>Creative Edits</h3>
+                    <p>Video and creative edit.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SELECTED WORK -->
+        <section class="projects" id="projects">
+            <div class="projects-header">
+                <p class="section-label">SELECTED WORK</p>
+
+                <p class="projects-intro">
+                    Websites, storefronts and experiments I've built from scratch
+                </p>
+            </div>
+
+            <div class="projects-title">
+                <h2>Things I've <span>created.</span></h2>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- PREZE -->
+                <article class="project-card">
+                    <a href="https://preze.free.nf/preze" class="project-image" data-title="PREZE" target="_blank"
+                        rel="noopener noreferrer">
+
+                        <img src="images/Preze-preview.jpg.png" alt="PREZE streetwear store" />
+                    </a>
+
+                    <div class="project-info">
+                        <div>
+                            <h3>PREZE</h3>
+                            <p>Streetwear E-commerce Demo</p>
+                        </div>
+
+                        <span class="project-type">E-COMMERCE</span>
+                    </div>
+                </article>
+
+
+                <!-- AUREN -->
+                <article class="project-card">
+                    <img src="images/Auren sample-optimised.png" alt="fashion website preview" loading="lazy"
+                        decoding="async" />
+
+                    <div class="project-info">
+                        <div>
+                            <h3>AUREN</h3>
+                            <p>Fashion Website Design</p>
+                        </div>
+
+                        <span class="project-type">WEB DESIGN</span>
+                    </div>
+                </article>
+
+                <!-- LEGALINK -->
+                <article class="project-card">
+                    <div class="project-image" data-title="LEGALINK">
+                        <img src="images/legalink preview.png" alt="LEGALINK lawyer appoinment platform preview" loading="lazy"
+                            decoding="async" />
+                    </div>
+
+                    <div class="project-info">
+                        <div>
+                            <h3>LEGALINK</h3>
+                            <p>Lawyer Appointment Booking Platform</p>
+                        </div>
+
+                        <span class="project-type">FULL-STACK DEVELOPMENT</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- EDITORIAL SECTION -->
+        <section class="editorial" id="editorial">
+            <div class="editorial-image">
+                <img src="images/promise pfp optimised.jpg" alt="Web Developer" loading="lazy"
+                        decoding="async" />
+            </div>
+
+            <div class="editorial-content">
+                <p class="section-label">A LITTLE MORE ABOUT MY WORK</p>
+
+                <h2>Building Skills For The Business I'm Creating.</h2>
+
+                <p>
+                    I don't claim to know everything yet, I just show up, keep
+                    learning, help other businesses build their online presence and put real care into my work and
+                    deliver while
+                    building my own.
+                </p>
+
+                <a href="#contact" class="button-primary">Let's Work Together</a>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="contact" id="contact">
+            <div class="contact-top">
+                <p class="section-label">GET IN TOUCH</p>
+                <span>HAVE A PROJECT IN MIND?</span>
+            </div>
+
+            <div class="contact-content">
+                <h2>Let's create something <span>meaningful.</span></h2>
+                <p>
+                    Have an idea, a project, or just want to connect? I'd love to hear
+                    from you.
+                </p>
+
+                <a href="mailto:peze44474@gmail.com" class="contact-button">
+                    Let's Talk
+                </a>
+
+                <a href="https://wa.me/2348069623782" class="contact-button" target="_blank" rel="noopener noreferrer">
+                    Chat on WhatsApp
+                </a>
+            </div>
+
+            <div class="contact-bottom">
+                <span>OPEN TO CREATIVE COLLABORATIONS</span>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <h2>PROMISE.DEV</h2>
+                <p>Turning ideas into reality.</p>
+            </div>
+
+            <div class="footer-column">
                 <h3>Explore</h3>
                 <a href="#home">Home</a>
                 <a href="#about">About</a>
-                <a href="#skills">Skills</a>
                 <a href="#projects">Projects</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Information</h3>
+                <a href="#skills">Skills</a>
                 <a href="#contact">Contact</a>
             </div>
 
-            <!-- Social Links -->
-            <div class="footer-socials">
-                <h3>Connect</h3>
+            <div class="footer-column">
+                <h3>Follow Me</h3>
 
-                <div class="social-icons">
-                    <a href="https://www.instagram.com/bypromise.co/" aria-label="Instagram">
-                        <i class="fab fa-instagram"></i>
-                    </a>
+                <a href="https://instagram.com/bypromise.co" target="_blank" rel="noopener noreferrer">
+                    Instagram
+                </a>
 
-                    <a href="https://www.tiktok.com/@promise.co_" aria-label="TikTok">
-                        <i class="fab fa-tiktok"></i>
-                    </a>
+                <a href="https://tiktok.com/@promise.co_" target="_blank" rel="noopener noreferrer">
+                    TikTok
+                </a>
 
-                    <a href="https://www.facebook.com/promise.co_" aria-label="Facebook">
-                        <i class="fab fa-facebook-f"></i>
-                    </a>
+                <a href="https://github.com/peze44474-crypto" target="_blank" rel="noopener noreferrer">
+                    GitHub
+                </a>
 
-                    <a href="https://github.com/peze44474-crypto" aria-label="GitHub">
-                        <i class="fab fa-github"></i>
-                    </a>
-                </div>
+                <a href="https://facebook.com/bypromise.co">Facbook</a>
             </div>
-
         </div>
 
-        <!-- Copyright -->
         <div class="footer-bottom">
             <p>© 2026 PROMISE.DEV. All rights reserved.</p>
-            <p>Designed & Built by Promise.</p>
+            <p>Designed & Built with purpose.</p>
         </div>
 
+        <div class="footer-watermark">PROMISE</div>
     </footer>
+    </div>
 
-    <script src="script.js"></script>
-
+    <script src="script.js" defer></script>
 </body>
 
 </html>
